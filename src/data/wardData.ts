@@ -4,7 +4,7 @@ export const WARD_INFO = {
   name: "PHƯỜNG TÂN MỸ",
   fullName: "ỦY BAN NHÂN DÂN PHƯỜNG TÂN MỸ",
   city: "THÀNH PHỐ HỒ CHÍ MINH",
-  district: "QUẬN 7 (Sáp nhập từ Tân Phú & Phú Mỹ)",
+  district: "P.TÂN MỸ (Sáp nhập từ Tân Phú & Phú Mỹ)",
   address: "Số 7 đường Tân Phú, phường Tân Mỹ, TPHCM (Trụ sở UBND Phường)",
   adminCenterAddress: "Số 4 Đường số 4, Phường Tân Mỹ, TP.HCM (Trung tâm Phục vụ Hành chính công)",
   policeAddress: "Số 39A Đường số 8, Phường Tân Mỹ, TP.HCM (Trụ sở Công an Phường)",
@@ -12,9 +12,9 @@ export const WARD_INFO = {
   email: "tanmy.q7@tphcm.gov.vn",
   workingHours: "Thứ 2 - Thứ 6: 07:30 - 11:30 & 13:00 - 17:00 | Thứ 7: 07:30 - 11:30 (Bộ phận Một cửa)",
   postalCode: "72911",
-  area: "6.5 km²",
-  population: "89.191 người",
-  density: "13.722 người/km²",
+  area: "6,45 km²",
+  population: "68.124 người",
+  density: "10.562 người/km²",
   slogan: "Thông tin - Đổi mới - Phát triển vì nhân dân phục vụ",
   facebookUrl: "https://www.facebook.com/p/Trung-t%C3%A2m-Cung-%E1%BB%A9ng-d%E1%BB%8Bch-v%E1%BB%A5-c%C3%B4ng-ph%C6%B0%E1%BB%9Dng-T%C3%A2n-M%E1%BB%B9-61588420693661/",
   oneStopHotline: "028.3785.0949",
@@ -27,20 +27,20 @@ export const WARD_INFO = {
 };
 
 export const STATISTICAL_METRICS: StatisticalMetric[] = [
-  { title: "Diện tích tự nhiên", value: "6.5 km²", colorBorderClass: "border-blue-700", note: "Địa giới hành chính Phường Tân Mỹ" },
-  { title: "Dân số toàn phường", value: "89.191 người", colorBorderClass: "border-red-700", note: "Quy mô dân số chính thức" },
-  { title: "Mật độ dân số", value: "13.722 /km²", colorBorderClass: "border-yellow-500", note: "Đô thị hóa cao, hạ tầng đồng bộ" },
+  { title: "Diện tích tự nhiên", value: "6,45 km²", colorBorderClass: "border-blue-700", note: "Địa giới hành chính P.Tân Mỹ" },
+  { title: "Dân số toàn phường", value: "68.124 người", colorBorderClass: "border-red-700", note: "Quy mô dân số chính thức" },
+  { title: "Mật độ dân số", value: "10.562 người/km²", colorBorderClass: "border-yellow-500", note: "Đô thị hóa cao, hạ tầng đồng bộ" },
   { title: "Địa bàn Khu phố", value: "22 Khu phố", colorBorderClass: "border-green-600", note: "100% chi bộ & ban điều hành kiện toàn" }
 ];
 
 export const NEWS_ARTICLES: NewsArticle[] = [
   {
     id: "news-1",
-    title: "Chính thức thành lập Phường Tân Mỹ (Quận 7) trên cơ sở sáp nhập Phường Tân Phú và một phần Phường Phú Mỹ",
+    title: "Chính thức thành lập Phường Tân Mỹ trên cơ sở sáp nhập Phường Tân Phú và một phần Phường Phú Mỹ",
     category: "Thời sự - Hành chính",
     date: "16/06/2025",
-    summary: "Theo Nghị quyết của Ủy ban Thường vụ Quốc hội, Phường Tân Mỹ (Quận 7) chính thức được thành lập từ việc sáp nhập toàn bộ Phường Tân Phú và một phần Phường Phú Mỹ, tạo quy mô đô thị 6,5 km² với 89.191 dân trên 22 khu phố.",
-    content: "Việc thành lập Phường Tân Mỹ nằm trong lộ trình sắp xếp các đơn vị hành chính cấp xã của TP. Hồ Chí Minh giai đoạn 2023 - 2025 nhằm tinh gọn bộ máy, nâng cao hiệu lực hiệu quả quản lý nhà nước và đầu tư phát triển hạ tầng đô thị hiện đại tại khu vực phía Nam thành phố. Phường Tân Mỹ sở hữu các trung tâm y tế, giáo dục hàng đầu như Bệnh viện FV, Bệnh viện Tim Tâm Đức, Bệnh viện Đa khoa Nguyễn Thị Thập và khu đô thị Phú Mỹ Hưng.",
+    summary: "Theo Nghị quyết của Ủy ban Thường vụ Quốc hội, Phường Tân Mỹ chính thức được thành lập từ việc sáp nhập toàn bộ Phường Tân Phú và một phần Phường Phú Mỹ, tạo quy mô đô thị 6,45 km² với 68.124 dân trên 22 khu phố, mật độ 10.562 người/km².",
+    content: "Việc thành lập Phường Tân Mỹ nằm trong lộ trình sắp xếp các đơn vị hành chính cấp xã của TP. Hồ Chí Minh giai đoạn 2023 - 2025 nhằm tinh gọn bộ máy, nâng cao hiệu lực hiệu quả quản lý nhà nước và đầu tư phát triển hạ tầng đô thị hiện đại tại khu vực phía Nam thành phố. P.Tân Mỹ sở hữu các trung tâm y tế, giáo dục hàng đầu như Bệnh viện FV, Bệnh viện Tim Tâm Đức, Bệnh viện Đa khoa và khu đô thị Phú Mỹ Hưng.",
     author: "Báo Lao Động",
     sourceName: "Báo Lao Động",
     sourceUrl: "https://laodong.vn/xa-hoi/tp-hcm-sap-nhap-phuong-quan-7-thanh-4-phuong-moi-1352410.ld",
@@ -49,7 +49,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
   },
   {
     id: "news-2",
-    title: "Mở rộng các tuyến hẻm và chống ngập triều cường trục đường Huỳnh Tấn Phát - Nguyễn Thị Thập tại Quận 7",
+    title: "Mở rộng các tuyến hẻm và chống ngập triều cường trục đường Huỳnh Tấn Phát - Nguyễn Thị Thập tại P.Tân Mỹ",
     category: "Hạ tầng - Đô thị",
     date: "12/05/2025",
     summary: "TP.HCM tập trung nâng cấp hệ thống thoát nước D400-D1000 chống ngập triều cường và vận động nhân dân hiến đất mở rộng các hẻm dân cư trên địa bàn Phường Tân Mỹ và Phú Thuận.",
@@ -62,10 +62,10 @@ export const NEWS_ARTICLES: NewsArticle[] = [
   },
   {
     id: "news-3",
-    title: "Sáp nhập 10 phường thành 4 phường mới tại Quận 7: Tinh gọn bộ máy, phục vụ người dân tốt hơn",
+    title: "Sáp nhập 10 phường thành 4 phường mới: Tinh gọn bộ máy, phục vụ người dân tốt hơn tại P.Tân Mỹ",
     category: "Cải cách hành chính",
     date: "18/06/2025",
-    summary: "Việc sắp xếp các đơn vị hành chính gồm thành lập các phường Tân Thuận, Tân Hưng, Tân Mỹ và Phú Thuận giúp Quận 7 tối ưu hóa nguồn lực, đẩy mạnh số hóa thủ tục hành chính phục vụ người dân.",
+    summary: "Việc sắp xếp các đơn vị hành chính gồm thành lập các phường Tân Thuận, Tân Hưng, Tân Mỹ và Phú Thuận giúp tối ưu hóa nguồn lực, đẩy mạnh số hóa thủ tục hành chính phục vụ người dân tại P.Tân Mỹ.",
     content: "Với mô hình quản lý hành chính tinh gọn, Trung tâm Phục vụ Hành chính công tại Phường Tân Mỹ (số 4 Đường số 4) và Trụ sở UBND Phường số 7 đường Tân Phú được trang bị hệ thống lấy số tự động, tiếp nhận hồ sơ dịch vụ công trực tuyến 24/7 và ứng dụng AI hỗ trợ giải đáp thắc mắc cho công dân.",
     author: "Báo Tuổi Trẻ",
     sourceName: "Báo Tuổi Trẻ",
@@ -75,7 +75,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
   },
   {
     id: "news-4",
-    title: "Đẩy mạnh Chuyển đổi số và Dịch vụ công trực tuyến toàn trình tại Phường Tân Mỹ (Quận 7)",
+    title: "Đẩy mạnh Chuyển đổi số và Dịch vụ công trực tuyến toàn trình tại Phường Tân Mỹ (P.Tân Mỹ)",
     category: "Chuyển đổi số (DTI)",
     date: "22/07/2025",
     summary: "Phường Tân Mỹ đẩy mạnh xếp hạng chỉ số Chuyển đổi số (DTI) nhờ triển khai hiệu quả Mô hình Dịch vụ công không giấy tờ, thanh toán trực tuyến và số hóa hồ sơ hộ tịch.",
@@ -407,6 +407,6 @@ export const EDUCATIONAL_INSTITUTIONS = [
 
 export const HEALTHCARE_FACILITIES = [
   { name: "Bệnh viện FV (FV Hospital)", address: "Số 6 Nguyễn Lương Bằng / Tân Mỹ", role: "Bệnh viện đa khoa quốc tế hàng đầu" },
-  { name: "Bệnh viện Quận 7", address: "Đường Nguyễn Thị Thập, Phường Tân Mỹ", role: "Bệnh viện hạng II tuyến quận" },
+  { name: "Bệnh viện Đa khoa (Nguyễn Thị Thập)", address: "Đường Nguyễn Thị Thập, Phường Tân Mỹ", role: "Bệnh viện hạng II trên địa bàn P.Tân Mỹ" },
   { name: "Trạm Y tế Phường Tân Mỹ", address: "Số 104 Nguyễn Thị Thập, Phường Tân Mỹ", role: "Chăm sóc sức khỏe ban đầu & tiêm chủng" }
 ];

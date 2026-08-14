@@ -35,10 +35,10 @@ export const GioiThieuView: React.FC = () => {
 
         <div className="space-y-3 text-sm text-slate-700 leading-relaxed text-justify">
           <p>
-            Phường Tân Mỹ là đơn vị hành chính mới thuộc Quận 7, Thành phố Hồ Chí Minh, được thành lập trên cơ sở sáp nhập toàn bộ phường Tân Phú và một phần phường Phú Mỹ cũ, chính thức đi vào hoạt động từ tháng 7/2025. Phường sở hữu vị trí chiến lược tiếp giáp khu đô thị Phú Mỹ Hưng, sông Ông Lớn và trục giao thông đại lộ Nguyễn Văn Linh, Nguyễn Thị Thập, Huỳnh Tấn Phát.
+            Phường Tân Mỹ (P.Tân Mỹ) là đơn vị hành chính thuộc Thành phố Hồ Chí Minh, được thành lập trên cơ sở sáp nhập toàn bộ phường Tân Phú và một phần phường Phú Mỹ cũ, chính thức đi vào hoạt động từ tháng 7/2025. Phường sở hữu vị trí chiến lược tiếp giáp khu đô thị Phú Mỹ Hưng, sông Ông Lớn và trục giao thông đại lộ Nguyễn Văn Linh, Nguyễn Thị Thập, Huỳnh Tấn Phát.
           </p>
           <p>
-            Với diện tích tự nhiên 6,5 km² và quy mô dân số 89.191 người trên 22 khu phố, Phường Tân Mỹ tập trung tinh gọn bộ máy hành chính, triển khai các trụ sở làm việc chuyên trách:
+            Với diện tích tự nhiên 6,45 km² và quy mô dân số 68.124 người trên 22 khu phố, mật độ dân số 10.562 người/km², Phường Tân Mỹ tập trung tinh gọn bộ máy hành chính, triển khai các trụ sở làm việc chuyên trách:
             <br />• <strong>Trụ sở Đảng ủy - HĐND - UBND - Mặt trận Tổ quốc Phường:</strong> Số 7 đường Tân Phú, Phường Tân Mỹ, TP.HCM.
             <br />• <strong>Trung tâm Phục vụ Hành chính công Phường:</strong> Số 4 Đường số 4, Phường Tân Mỹ, TP.HCM.
             <br />• <strong>Trụ sở Công an Phường:</strong> Số 39A Đường số 8, Phường Tân Mỹ, TP.HCM.

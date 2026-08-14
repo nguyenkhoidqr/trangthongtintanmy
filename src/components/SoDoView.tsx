@@ -63,7 +63,7 @@ export const SoDoView: React.FC = () => {
           <span>Danh sách lãnh đạo & Cơ cấu tổ chức Phường Tân Mỹ</span>
         </div>
         <span className="text-yellow-300 text-xs font-mono bg-blue-900/80 px-2.5 py-1 rounded border border-blue-700">
-          QUẬN 7 - TP. HỒ CHÍ MINH
+          P.TÂN MỸ - TP. HỒ CHÍ MINH
         </span>
       </div>
 

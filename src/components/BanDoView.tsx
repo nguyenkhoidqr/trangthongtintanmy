@@ -10,7 +10,9 @@ export const BanDoView: React.FC = () => {
       
       <div className="bg-[#004282] text-white py-2.5 px-4 text-sm sm:text-base font-bold uppercase tracking-wide border-l-[5px] border-[#a30000] font-serif mb-4 shadow-sm flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
         <span>Bản đồ ranh giới địa giới hành chính & 22 Khu phố Phường Tân Mỹ</span>
-        <span className="text-yellow-300 text-xs font-mono">1.42 KM² • 35.420 DÂN</span>
+        <span className="text-yellow-300 text-xs font-mono uppercase">
+          DIỆN TÍCH: {WARD_INFO.area} • DÂN SỐ: {WARD_INFO.population} • MẬT ĐỘ: {WARD_INFO.density}
+        </span>
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-4 gap-6 mb-6">

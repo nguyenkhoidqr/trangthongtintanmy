@@ -1,0 +1,6 @@
+{
+  "name": "Trang Thông Tin Điện Tử Phường Tân Mỹ",
+  "description": "Trang thông tin điện tử chính thức của Ủy ban nhân dân Phường Tân Mỹ, Thành phố Hồ Chí Minh",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
